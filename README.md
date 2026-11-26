@@ -26,6 +26,8 @@ Nodetty is a fast SSH manager for macOS: a tree of your servers on the left, ter
 
 Get the latest version from **[Releases](../../releases/latest)**. Works on Apple Silicon and Intel Macs.
 
+**[User guide](GUIDE.md)** — install, sync between Macs, passwords and keys, tmux tips, shortcuts, troubleshooting.
+
 ## Support the project
 
 Nodetty is free. If it saves you time, a donation in **USDT** helps keep it going.
@@ -62,6 +64,8 @@ Nodetty — быстрый SSH-менеджер для macOS: дерево се�
 ## Скачать
 
 Последняя версия — в разделе **[Releases](../../releases/latest)**. Работает на маках с Apple Silicon и Intel.
+
+**[Руководство](GUIDE.md#русский)** — установка, синхронизация между маками, пароли и ключи, советы по tmux, горячие клавиши, если что-то не так.
 
 ## Поддержать проект
 
