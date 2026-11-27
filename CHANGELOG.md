@@ -1,0 +1,153 @@
+# Nodetty — Changelog / Список изменений
+
+<!-- Файл создан из changelog.json командой npm run changelog — правьте источник. -->
+
+**English** · [Русский](#русский)
+
+## English
+
+### November 2026
+
+**1.1.0**
+
+- Changelog — now on the website and in About → What's new.
+- If input didn't reach the terminal or macOS denied Keychain access, the app now tells you instead of staying silent.
+- Fixed a memory leak when opening and closing panes a lot.
+- The app window is now protected against foreign code (Content Security Policy).
+- Major internal code restructuring — behavior is the same, new features will be easier to add.
+
+**1.0.3**
+
+- User guide in English and Russian: install, sync, keys, tmux, shortcuts.
+
+**1.0.1**
+
+- Internal improvements: automated tests and developer documentation.
+
+**1.0.0**
+
+- ShellDeck is now Nodetty. Your config and saved passwords move over automatically.
+- ⌘C copies the terminal selection; right-click no longer clears it.
+- ⌥ + drag selects text over tmux, mc and vim.
+- Copying in tmux on a server goes straight to your Mac clipboard.
+- About window and a way to support the project.
+- Ready-made builds for Apple Silicon and Intel on GitHub.
+
+**0.9**
+
+- Split panes: up to four terminals per tab, typing into all panes at once.
+- Own app menu: ⌘W closes a pane, not the window.
+- Server stats: OS, uptime, load, memory, disk.
+- Markdown notes for servers and folders, with a Run button on code blocks.
+
+**0.8**
+
+- Server passwords live in the macOS Keychain and are filled in automatically.
+- Install your SSH key on a server in one click, RouterOS included.
+- Auto-reconnect on dropped connections and a Command on connect (e.g. tmux).
+- Tab colors for folders and servers — so you don't mix up production.
+- tmux and mc now open full-size right away.
+
+**0.7**
+
+- Your own list of systems (Linux, FreeBSD, RouterOS…) with label colors.
+- Hoster suggestions while typing.
+- Better contrast, folder icons, adjustable interface and terminal font size.
+
+**0.6**
+
+- Folders right in the tree: create, rename, delete, drag.
+
+**0.5**
+
+- Drag servers to reorder them or move them between folders.
+
+**0.4**
+
+- Server info: user, IP, country flag, hoster.
+
+**0.3**
+
+- Cheat sheets are editable right in the app.
+
+**0.2**
+
+- Add and edit servers with a form, not only in the file.
+
+**0.1**
+
+- First version: server tree, terminal tabs, cheat sheets, config in iCloud.
+
+## Русский
+
+### Ноябрь 2026
+
+**1.1.0**
+
+- Список изменений — теперь на сайте и в «О программе → Что нового».
+- Если ввод не дошёл до терминала или macOS не дала доступ к Связке ключей, приложение теперь скажет об этом, а не промолчит.
+- Исправлена утечка памяти при частом открытии и закрытии панелей.
+- Защита окна приложения от постороннего кода (Content Security Policy).
+- Большая внутренняя переработка кода — поведение не изменилось, а новые функции станет проще добавлять.
+
+**1.0.3**
+
+- Руководство пользователя на русском и английском: установка, синхронизация, ключи, tmux, горячие клавиши.
+
+**1.0.1**
+
+- Внутренние улучшения: автоматические тесты и документация для разработки.
+
+**1.0.0**
+
+- ShellDeck теперь называется Nodetty. Конфиг и сохранённые пароли переносятся сами.
+- ⌘C копирует выделение в терминале; правый клик больше не сбрасывает выделение.
+- ⌥ + мышь выделяет текст поверх tmux, mc и vim.
+- Копирование в tmux на сервере сразу попадает в буфер обмена мака.
+- «О программе» и возможность поддержать проект.
+- Готовые сборки для Apple Silicon и Intel — на GitHub.
+
+**0.9**
+
+- Разделение экрана: до четырёх терминалов во вкладке, ввод сразу во все панели.
+- Собственное меню приложения: ⌘W закрывает панель, а не окно.
+- Сводка о сервере: ОС, аптайм, нагрузка, память, диск.
+- Заметки к серверам и папкам в Markdown, с кнопкой «Выполнить» у блоков кода.
+
+**0.8**
+
+- Пароли серверов хранятся в Связке ключей macOS и подставляются сами.
+- Установка вашего SSH-ключа на сервер в один клик, включая RouterOS.
+- Автопереподключение при обрыве связи и «Команда при входе» (например, tmux).
+- Цвет вкладок для папок и серверов — чтобы не перепутать продакшн.
+- tmux и mc сразу открываются на весь экран.
+
+**0.7**
+
+- Свой список систем (Linux, FreeBSD, RouterOS…) с цветами меток.
+- Подсказки хостеров при вводе.
+- Выше контраст, иконки папок, настраиваемый размер интерфейса и шрифта терминала.
+
+**0.6**
+
+- Папки прямо в дереве: создание, переименование, удаление, перетаскивание.
+
+**0.5**
+
+- Серверы можно перетаскивать, меняя порядок и папку.
+
+**0.4**
+
+- Справка о сервере: пользователь, IP, страна с флагом, хостер.
+
+**0.3**
+
+- Шпаргалки редактируются прямо в приложении.
+
+**0.2**
+
+- Серверы добавляются и правятся через форму, а не только в файле.
+
+**0.1**
+
+- Первая версия: дерево серверов, вкладки с терминалом, шпаргалки, конфиг в iCloud.
