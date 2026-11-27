@@ -8,6 +8,15 @@
 
 ### November 2026
 
+**1.3.0**
+
+- Import servers from ~/.ssh/config: on first launch or any time from the Terminal menu, choosing which ones.
+- Variables in cheat sheets: {{service}} asks for a value before running, {{service:nginx}} comes with a default. Entered values are remembered per server.
+- Command confirmation: mark a folder or server, and commands from cheat sheets or notes run only after you confirm.
+- Tabs and panes are restored after a restart.
+- A dot next to each server shows whether it responds: green — yes, red — no.
+- A «Cheat sheets:» label in front of the cheat sheet buttons.
+
 **1.2.0**
 
 - Search the terminal output: ⌘F, jump between matches with ⌘G and ⇧⌘G, case-sensitive and regex modes.
@@ -87,6 +96,15 @@
 ## Русский
 
 ### Ноябрь 2026
+
+**1.3.0**
+
+- Импорт серверов из ~/.ssh/config: при первом запуске или в любой момент из меню «Терминал», с выбором, какие именно.
+- Переменные в шпаргалках: {{сервис}} спросит значение перед запуском, {{сервис:nginx}} — со значением по умолчанию. Введённое запоминается для каждого сервера.
+- Подтверждение команд: отметьте папку или сервер — и команда из шпаргалки или заметки выполнится только после «Да».
+- Вкладки и панели восстанавливаются после перезапуска.
+- Точка у сервера в дереве показывает, отвечает ли он: зелёная — да, красная — нет.
+- Подпись «Шпаргалки:» перед кнопками шпаргалок.
 
 **1.2.0**
 

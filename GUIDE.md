@@ -34,7 +34,11 @@ Nodetty creates its config with a few example servers and cheat sheets:
 - **with iCloud Drive:** `iCloud Drive/Nodetty/config.toml`
 - **without iCloud Drive:** `~/Library/Application Support/Nodetty/config.toml`
 
-Delete the examples and add your own servers with the **＋** button next to the search field (or ⌘N).
+If your `~/.ssh/config` already lists servers, Nodetty offers to import them right away — you pick which ones.
+Otherwise it starts with a few examples: delete them and add your own servers with the **＋** button next to the search field (or ⌘N).
+
+**Import from `~/.ssh/config` any time:** menu Terminal → «Импорт из ~/.ssh/config…» (import), or right-click empty space in the tree.
+Nodetty copies the address, user, port, key, ProxyJump and the rest of the settings — so imported servers work on your other Macs too.
 The config is a plain text file — you can also edit it by hand (✎ button at the top). Nodetty keeps your comments.
 
 ## Servers, folders, cheat sheets
@@ -45,7 +49,11 @@ The config is a plain text file — you can also edit it by hand (✎ button at 
 - **Server info:** the ⓘ button shows user, IP, country, hoster and live stats (OS, uptime, load, memory, disk).
 - **Cheat sheets:** buttons at the top. Click a command to paste it into the terminal, ⇧-click to run it.
   ＋ at the end of the bar creates a new cheat sheet; select text in the terminal before adding a command to prefill it.
+- **Variables in cheat sheets:** write `{{service}}` in a command, and Nodetty asks for the value before running it; `{{service:nginx}}` comes with a default. Values are remembered per server.
+- **Command confirmation:** right-click a folder → «Подтверждать команды» (confirm commands), or tick it in the server form. Commands from cheat sheets and notes then run only after you confirm. Pasting without Enter never asks.
 - **Split panes:** ⌘D / ⇧⌘D, up to 4 per tab, or drag a server from the tree onto an edge of the terminal.
+- **Availability:** the dot next to a server is green when it answers on its SSH port, red when it doesn't, and hollow for servers behind ProxyJump (not checked). Turn it off in ⚙ → «Терминал» (terminal).
+- **Your tabs come back:** after a restart Nodetty reopens the same tabs and panes and reconnects. Turn it off in ⚙ → «Терминал».
 - **Notes:** ⌘I. Markdown; code blocks get «Копировать» / «Вставить» / «Выполнить» (copy / paste / run) buttons. Don’t keep passwords in notes — they are stored as plain text.
 
 Nodetty uses the system `ssh`, so everything in your `~/.ssh/config` (aliases, keys, ProxyJump) just works.
@@ -134,6 +142,7 @@ Then delete `ShellDeck.app` and, when every Mac is updated, the `ShellDeck` fold
 - **Config error at the bottom of the sidebar** — the file has a typo (often “smart quotes” added by TextEdit).
   Fix it in a code editor; Nodetty keeps showing the last working version meanwhile.
 - **How do I update?** Nodetty tells you when a new version is out (About → «Проверять обновления при запуске» (check for updates on launch)). Download it, quit Nodetty and replace `Nodetty.app` in Applications — your servers and passwords stay.
+- **A server's dot is red, but it works** — the check opens a connection to its SSH port; a firewall that only lets your SSH client through can make it look down. The dot doesn't affect connecting.
 - **Auto-reconnect is annoying** — turn it off in ⚙ → «Терминал» (terminal). Typing `exit` never triggers it.
 
 ## Uninstall
@@ -174,7 +183,11 @@ Nodetty создаёт конфиг с несколькими примерами
 - **если включён iCloud Drive:** `iCloud Drive/Nodetty/config.toml`
 - **если нет:** `~/Library/Application Support/Nodetty/config.toml`
 
-Удалите примеры и добавьте свои серверы кнопкой **＋** рядом с поиском (или ⌘N).
+Если в вашем `~/.ssh/config` уже есть серверы, Nodetty сразу предложит их импортировать — с выбором, какие именно.
+Если нет — начнёт с нескольких примеров: удалите их и добавьте свои серверы кнопкой **＋** рядом с поиском (или ⌘N).
+
+**Импорт из `~/.ssh/config` в любой момент:** меню «Терминал» → «Импорт из ~/.ssh/config…» или правый клик по пустому месту дерева.
+Nodetty копирует адрес, пользователя, порт, ключ, ProxyJump и остальные настройки — поэтому импортированные серверы работают и на других ваших маках.
 Конфиг — обычный текстовый файл, его можно править и руками (кнопка ✎ сверху). Ваши комментарии Nodetty сохраняет.
 
 ## Серверы, папки, шпаргалки
@@ -185,7 +198,11 @@ Nodetty создаёт конфиг с несколькими примерами
 - **Справка о сервере:** кнопка ⓘ — пользователь, IP, страна, хостер и сводка (ОС, аптайм, нагрузка, память, диск).
 - **Шпаргалки:** кнопки сверху. Клик по команде вставляет её в терминал, ⇧-клик — выполняет.
   ＋ в конце панели создаёт новую шпаргалку; если перед добавлением команды выделить текст в терминале, он подставится сам.
+- **Переменные в шпаргалках:** напишите в команде `{{сервис}}` — перед запуском Nodetty спросит значение; `{{сервис:nginx}}` — со значением по умолчанию. Введённое запоминается для каждого сервера.
+- **Подтверждение команд:** правый клик по папке → «Подтверждать команды» или отметка в форме сервера. Тогда команды из шпаргалок и заметок выполняются только после подтверждения. Вставка без Enter не спрашивает никогда.
 - **Разделение экрана:** ⌘D / ⇧⌘D, до 4 панелей во вкладке, или перетащите сервер из дерева на край терминала.
+- **Доступность:** точка у сервера зелёная, если он отвечает на порту SSH, красная — если нет, пустая — у серверов за ProxyJump (их не проверить напрямую). Выключить — ⚙ → «Терминал».
+- **Вкладки возвращаются:** после перезапуска Nodetty открывает те же вкладки и панели и переподключается. Выключить — ⚙ → «Терминал».
 - **Заметки:** ⌘I. Markdown; у блоков кода кнопки «Копировать», «Вставить», «Выполнить». Пароли в заметках не храните — они лежат открытым текстом.
 
 Nodetty использует системный `ssh`, поэтому всё из `~/.ssh/config` (алиасы, ключи, ProxyJump) работает как есть.
@@ -274,6 +291,7 @@ Nodetty использует системный `ssh`, поэтому всё и�
 - **Ошибка конфига внизу панели** — в файле опечатка (часто «умные» кавычки от TextEdit).
   Исправьте в редакторе кода; пока что Nodetty показывает последнюю рабочую версию.
 - **Как обновиться?** Nodetty сам сообщит о новой версии («О программе» → «Проверять обновления при запуске»). Скачайте её, закройте Nodetty и замените `Nodetty.app` в «Программах» — серверы и пароли сохранятся.
+- **Точка у сервера красная, а он работает** — проверка открывает соединение на порт SSH; если файрвол пропускает только ваш ssh-клиент, сервер может выглядеть недоступным. На подключение точка не влияет.
 - **Мешает автопереподключение** — выключите в ⚙ → «Терминал». Команда `exit` его никогда не вызывает.
 
 ## Удаление
