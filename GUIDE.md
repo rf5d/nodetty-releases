@@ -115,6 +115,7 @@ Then delete `ShellDeck.app` and, when every Mac is updated, the `ShellDeck` fold
 | Close pane / close window | ⌘W / ⇧⌘W |
 | Next / previous tab | ⇧⌘] / ⇧⌘[ , or ⌘1…⌘9 |
 | Notes | ⌘I |
+| Search terminal output / next / previous | ⌘F / ⌘G / ⇧⌘G |
 | Copy selection in terminal | ⌘C |
 | Select over tmux / mc / vim | ⌥ + drag |
 | Terminal font bigger / smaller / reset | ⌘+ / ⌘− / ⌘0 |
@@ -132,6 +133,7 @@ Then delete `ShellDeck.app` and, when every Mac is updated, the `ShellDeck` fold
 - **«Сохранённый пароль не подошёл» (saved password didn’t work)** — the password changed on the server; update it in the server form.
 - **Config error at the bottom of the sidebar** — the file has a typo (often “smart quotes” added by TextEdit).
   Fix it in a code editor; Nodetty keeps showing the last working version meanwhile.
+- **How do I update?** Nodetty tells you when a new version is out (About → «Проверять обновления при запуске» (check for updates on launch)). Download it, quit Nodetty and replace `Nodetty.app` in Applications — your servers and passwords stay.
 - **Auto-reconnect is annoying** — turn it off in ⚙ → «Терминал» (terminal). Typing `exit` never triggers it.
 
 ## Uninstall
@@ -253,6 +255,7 @@ Nodetty использует системный `ssh`, поэтому всё и�
 | Закрыть панель / окно | ⌘W / ⇧⌘W |
 | Следующая / предыдущая вкладка | ⇧⌘] / ⇧⌘[ , или ⌘1…⌘9 |
 | Заметки | ⌘I |
+| Поиск по выводу терминала / далее / ранее | ⌘F / ⌘G / ⇧⌘G |
 | Копировать выделение в терминале | ⌘C |
 | Выделить поверх tmux / mc / vim | ⌥ + мышь |
 | Шрифт терминала крупнее / мельче / сброс | ⌘+ / ⌘− / ⌘0 |
@@ -270,6 +273,7 @@ Nodetty использует системный `ssh`, поэтому всё и�
 - **«Сохранённый пароль не подошёл»** — пароль на сервере сменился; обновите его в форме сервера.
 - **Ошибка конфига внизу панели** — в файле опечатка (часто «умные» кавычки от TextEdit).
   Исправьте в редакторе кода; пока что Nodetty показывает последнюю рабочую версию.
+- **Как обновиться?** Nodetty сам сообщит о новой версии («О программе» → «Проверять обновления при запуске»). Скачайте её, закройте Nodetty и замените `Nodetty.app` в «Программах» — серверы и пароли сохранятся.
 - **Мешает автопереподключение** — выключите в ⚙ → «Терминал». Команда `exit` его никогда не вызывает.
 
 ## Удаление

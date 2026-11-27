@@ -8,6 +8,12 @@
 
 ### November 2026
 
+**1.2.0**
+
+- Search the terminal output: ⌘F, jump between matches with ⌘G and ⇧⌘G, case-sensitive and regex modes.
+- Nodetty now tells you when a new version is out. Turn the check off or run it manually in About.
+- Notes are parsed by a well-tested library: they look the same, and quotes, dividers and strikethrough now work too.
+
 **1.1.0**
 
 - Changelog — now on the website and in About → What's new.
@@ -81,6 +87,12 @@
 ## Русский
 
 ### Ноябрь 2026
+
+**1.2.0**
+
+- Поиск по выводу терминала: ⌘F, переход по совпадениям — ⌘G и ⇧⌘G, учёт регистра и регулярные выражения.
+- Nodetty сам сообщит о новой версии. Проверку можно выключить или запустить вручную в «О программе».
+- Заметки разбирает проверенная библиотека: выглядят как раньше, а цитаты, разделители и зачёркивание теперь тоже работают.
 
 **1.1.0**
 
