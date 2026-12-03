@@ -6,6 +6,18 @@
 
 ## English
 
+### December 2026
+
+**1.4.0**
+
+- Tabs can be dragged with the mouse to reorder them.
+- The active tab stands out more: lighter background and a gold underline.
+- Tab menu on right-click: reconnect, duplicate, reveal the server in the tree, close others or close to the right.
+- ⇧⌘T brings back a closed tab — with the same split panes, reconnected.
+- Double-click empty space in the tab bar to open a new local terminal.
+- With connections open, ⌘Q and closing the window ask first. Turn it off in the Terminal settings.
+- Fixed: the Delete item in context menus looked like an empty red bar.
+
 ### November 2026
 
 **1.3.0**
@@ -94,6 +106,18 @@
 - First version: server tree, terminal tabs, cheat sheets, config in iCloud.
 
 ## Русский
+
+### Декабрь 2026
+
+**1.4.0**
+
+- Вкладки можно перетаскивать мышью, меняя их порядок.
+- Активная вкладка стала заметнее: светлый фон и золотая черта снизу.
+- Меню вкладки по правому клику: переподключить, дублировать, показать сервер в дереве, закрыть другие или справа.
+- ⇧⌘T возвращает закрытую вкладку — с тем же разделением и переподключением.
+- Двойной клик по пустому месту строки вкладок открывает новый локальный терминал.
+- Если открыты подключения, ⌘Q и закрытие окна сначала спросят. Отключить — в настройках «Терминал».
+- Исправлено: пункт «Удалить» в контекстном меню выглядел пустой красной полосой.
 
 ### Ноябрь 2026
 

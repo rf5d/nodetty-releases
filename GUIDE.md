@@ -53,6 +53,8 @@ The config is a plain text file — you can also edit it by hand (✎ button at 
 - **Command confirmation:** right-click a folder → «Подтверждать команды» (confirm commands), or tick it in the server form. Commands from cheat sheets and notes then run only after you confirm. Pasting without Enter never asks.
 - **Split panes:** ⌘D / ⇧⌘D, up to 4 per tab, or drag a server from the tree onto an edge of the terminal.
 - **Availability:** the dot next to a server is green when it answers on its SSH port, red when it doesn't, and hollow for servers behind ProxyJump (not checked). Turn it off in ⚙ → «Терминал» (terminal).
+- **Tabs:** drag them to reorder; right-click a tab for «Переподключить» (reconnect), «Дублировать» (duplicate), «Показать в дереве» (reveal in tree), «Закрыть другие» / «Закрыть справа» (close others / to the right).
+- **Quitting with open connections:** ⌘Q and closing the window ask first; press ⌘Q twice to quit right away. Turn it off in ⚙ → «Терминал». Quitting from the Dock doesn't ask.
 - **Your tabs come back:** after a restart Nodetty reopens the same tabs and panes and reconnects. Turn it off in ⚙ → «Терминал».
 - **Notes:** ⌘I. Markdown; code blocks get «Копировать» / «Вставить» / «Выполнить» (copy / paste / run) buttons. Don’t keep passwords in notes — they are stored as plain text.
 
@@ -114,7 +116,8 @@ Then delete `ShellDeck.app` and, when every Mac is updated, the `ShellDeck` fold
 
 | Action | Keys |
 |---|---|
-| New local tab | ⌘T |
+| New local tab | ⌘T, or double-click empty space in the tab bar |
+| Bring back a closed tab | ⇧⌘T |
 | New server / new folder | ⌘N / ⇧⌘N |
 | Find a server | ⌘K |
 | Split right / split down | ⌘D / ⇧⌘D |
@@ -202,6 +205,8 @@ Nodetty копирует адрес, пользователя, порт, клю�
 - **Подтверждение команд:** правый клик по папке → «Подтверждать команды» или отметка в форме сервера. Тогда команды из шпаргалок и заметок выполняются только после подтверждения. Вставка без Enter не спрашивает никогда.
 - **Разделение экрана:** ⌘D / ⇧⌘D, до 4 панелей во вкладке, или перетащите сервер из дерева на край терминала.
 - **Доступность:** точка у сервера зелёная, если он отвечает на порту SSH, красная — если нет, пустая — у серверов за ProxyJump (их не проверить напрямую). Выключить — ⚙ → «Терминал».
+- **Вкладки:** перетаскивайте мышью, чтобы поменять порядок; правый клик по вкладке — «Переподключить», «Дублировать», «Показать в дереве», «Закрыть другие» / «Закрыть справа».
+- **Выход при открытых подключениях:** ⌘Q и закрытие окна сначала спросят; дважды ⌘Q — выйти сразу. Отключить — ⚙ → «Терминал». Выход из Дока не спрашивает.
 - **Вкладки возвращаются:** после перезапуска Nodetty открывает те же вкладки и панели и переподключается. Выключить — ⚙ → «Терминал».
 - **Заметки:** ⌘I. Markdown; у блоков кода кнопки «Копировать», «Вставить», «Выполнить». Пароли в заметках не храните — они лежат открытым текстом.
 
@@ -263,7 +268,8 @@ Nodetty использует системный `ssh`, поэтому всё и�
 
 | Действие | Клавиши |
 |---|---|
-| Новая локальная вкладка | ⌘T |
+| Новая локальная вкладка | ⌘T или двойной клик по пустому месту строки вкладок |
+| Вернуть закрытую вкладку | ⇧⌘T |
 | Новый сервер / новая папка | ⌘N / ⇧⌘N |
 | Найти сервер | ⌘K |
 | Разделить вправо / вниз | ⌘D / ⇧⌘D |
