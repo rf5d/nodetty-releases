@@ -56,6 +56,7 @@ The config is a plain text file — you can also edit it by hand (✎ button at 
 - **Tabs:** drag them to reorder; right-click a tab for «Переподключить» (reconnect), «Дублировать» (duplicate), «Показать в дереве» (reveal in tree), «Закрыть другие» / «Закрыть справа» (close others / to the right).
 - **Quitting with open connections:** ⌘Q and closing the window ask first; press ⌘Q twice to quit right away. Turn it off in ⚙ → «Терминал». Quitting from the Dock doesn't ask.
 - **Your tabs come back:** after a restart Nodetty reopens the same tabs and panes and reconnects. Turn it off in ⚙ → «Терминал».
+- **Scrollback:** how many lines you can scroll back in each pane — ⚙ → «Терминал» → «История прокрутки» (default 5,000). More lines use more memory.
 - **Notes:** ⌘I. Markdown; code blocks get «Копировать» / «Вставить» / «Выполнить» (copy / paste / run) buttons. Don’t keep passwords in notes — they are stored as plain text.
 
 Nodetty uses the system `ssh`, so everything in your `~/.ssh/config` (aliases, keys, ProxyJump) just works.
@@ -208,6 +209,7 @@ Nodetty копирует адрес, пользователя, порт, клю�
 - **Вкладки:** перетаскивайте мышью, чтобы поменять порядок; правый клик по вкладке — «Переподключить», «Дублировать», «Показать в дереве», «Закрыть другие» / «Закрыть справа».
 - **Выход при открытых подключениях:** ⌘Q и закрытие окна сначала спросят; дважды ⌘Q — выйти сразу. Отключить — ⚙ → «Терминал». Выход из Дока не спрашивает.
 - **Вкладки возвращаются:** после перезапуска Nodetty открывает те же вкладки и панели и переподключается. Выключить — ⚙ → «Терминал».
+- **История прокрутки:** сколько строк можно пролистать назад в каждой панели — ⚙ → «Терминал» → «История прокрутки» (по умолчанию 5 000). Больше строк — больше памяти.
 - **Заметки:** ⌘I. Markdown; у блоков кода кнопки «Копировать», «Вставить», «Выполнить». Пароли в заметках не храните — они лежат открытым текстом.
 
 Nodetty использует системный `ssh`, поэтому всё из `~/.ssh/config` (алиасы, ключи, ProxyJump) работает как есть.

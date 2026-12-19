@@ -8,6 +8,13 @@
 
 ### December 2026
 
+**1.5.0**
+
+- The app is about a quarter smaller — and just as fast.
+- The terminal runs on the new xterm.js: output without flicker, and visible tabs are drawn by the GPU, so heavy output is faster.
+- New setting “Scrollback” (⚙ → Terminal). The default is 5,000 lines instead of 10,000, so terminals use about half the memory.
+- Less background work: the config isn't re-read while the window is minimized, and an unchanged file isn't parsed again.
+
 **1.4.1**
 
 - Security: a saved server password is handed only to the ssh launched by Nodetty itself — once per connection. Before, another program on the Mac could get it bypassing the Keychain.
@@ -117,6 +124,13 @@
 ## Русский
 
 ### Декабрь 2026
+
+**1.5.0**
+
+- Приложение стало примерно на четверть меньше — при той же скорости работы.
+- Терминал на новой версии xterm.js: вывод без мерцания, а видимые вкладки рисует видеокарта — большой вывод идёт быстрее.
+- Новая настройка «История прокрутки» (⚙ → «Терминал»). По умолчанию 5 000 строк вместо 10 000 — терминалы занимают примерно вдвое меньше памяти.
+- Меньше работы в фоне: пока окно свёрнуто, конфиг не перечитывается, а неизменённый файл не разбирается заново.
 
 **1.4.1**
 
