@@ -8,6 +8,15 @@
 
 ### December 2026
 
+**1.4.1**
+
+- Security: a saved server password is handed only to the ssh launched by Nodetty itself — once per connection. Before, another program on the Mac could get it bypassing the Keychain.
+- Security: a host or user starting with “-” or containing spaces can no longer be saved or launched — ssh would treat it as its own option.
+- Fixed: “Detect country and provider for all” stopped halfway through the list.
+- Fixed: the last edits to a note were lost if you quit right away. Now the note is saved first.
+- Fixed: a stuck tab could block typing in all the others.
+- Updated the serde_json library (vulnerability fixes) and removed leftover “zombie” processes after opening links and the config.
+
 **1.4.0**
 
 - Tabs can be dragged with the mouse to reorder them.
@@ -108,6 +117,15 @@
 ## Русский
 
 ### Декабрь 2026
+
+**1.4.1**
+
+- Безопасность: сохранённый пароль сервера получает только ssh, запущенный самим Nodetty, — один раз на подключение. Раньше другая программа на маке могла получить его в обход Связки ключей.
+- Безопасность: хост или пользователь, начинающиеся с «-» или с пробелами, больше не сохраняются и не запускаются — ssh принял бы их за свои параметры.
+- Исправлено: «Определить страну и хостера для всех» обрывалось на середине списка.
+- Исправлено: последние правки заметки терялись, если сразу закрыть приложение. Теперь заметка сначала сохраняется.
+- Исправлено: зависшая вкладка могла блокировать ввод во все остальные.
+- Обновлена библиотека serde_json (исправлены уязвимости) и убраны «зомби»-процессы после открытия ссылок и конфига.
 
 **1.4.0**
 
