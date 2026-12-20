@@ -8,6 +8,12 @@
 
 ### December 2026
 
+**1.5.1**
+
+- Fixed: after starting with several restored tabs, Nodetty could use almost 1 GB of memory.
+- GPU acceleration is now a separate setting (⚙ → Terminal), off by default: without it the terminal uses less memory and is just as fast.
+- Tabs can be renamed: double-click a tab or choose Rename… in its menu. The name survives a restart and is gone once you close the tab.
+
 **1.5.0**
 
 - The app is about a quarter smaller — and just as fast.
@@ -124,6 +130,12 @@
 ## Русский
 
 ### Декабрь 2026
+
+**1.5.1**
+
+- Исправлено: после запуска с несколькими восстановленными вкладками Nodetty мог занимать почти 1 ГБ памяти.
+- Ускорение видеокартой теперь отдельная настройка (⚙ → «Терминал»), по умолчанию выключена: без него терминал занимает меньше памяти, а работает так же быстро.
+- Вкладку можно переименовать: двойной клик по ней или «Переименовать…» в её меню. Имя сохраняется и после перезапуска, а при закрытии вкладки пропадает.
 
 **1.5.0**
 
