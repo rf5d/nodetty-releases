@@ -8,6 +8,11 @@
 
 ### December 2026
 
+**1.5.2**
+
+- Updated the app foundation (Tauri 2.13) and supporting libraries: bug fixes, and no known vulnerable or abandoned libraries left in the dependencies.
+- Every release now passes all checks automatically before it ships, so a broken version won't reach you.
+
 **1.5.1**
 
 - Fixed: after starting with several restored tabs, Nodetty could use almost 1 GB of memory.
@@ -130,6 +135,11 @@
 ## Русский
 
 ### Декабрь 2026
+
+**1.5.2**
+
+- Обновлены основа приложения (Tauri 2.13) и вспомогательные библиотеки: исправления ошибок, в зависимостях не осталось ни одной известной уязвимости или заброшенной библиотеки.
+- Перед каждым выпуском теперь автоматически проходят все проверки — версия с ошибкой до вас не дойдёт.
 
 **1.5.1**
 
