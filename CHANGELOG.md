@@ -8,6 +8,18 @@
 
 ### December 2026
 
+**1.5.3**
+
+- Fixed: a command with endless or very large output could take gigabytes of memory while ⌃C did nothing. Memory no longer grows, and ⌃C stops it at once.
+- Security: when connecting through a jump host (ProxyJump), the saved password of the target server is no longer sent to it. You type the jump host's password in the terminal.
+- Security: edits made in the app keep the config file's permissions; an unused password grant expires after 2 minutes.
+- Command confirmation now also asks when pasting several lines if the terminal would run them right away.
+- Fixed: the last edit to a note was lost if you switched tabs (⌘1…⌘9) or closed the tab (⌘W) right away.
+- Fixed: if the config file is a symlink (for example, into dotfiles), the first edit replaced it with a regular file.
+- Fixed: auto-reconnect didn't work if “Permission denied” was in the output before the drop; clicking “Reconnect” several times left extra connections behind.
+- A slow disk, iCloud or the Keychain no longer freezes the window.
+- New shortcuts: ⌃Tab and ⌃⇧Tab for the next and previous tab. ⇧⌘] and ⇧⌘[ still work.
+
 **1.5.2**
 
 - Updated the app foundation (Tauri 2.13) and supporting libraries: bug fixes, and no known vulnerable or abandoned libraries left in the dependencies.
@@ -135,6 +147,18 @@
 ## Русский
 
 ### Декабрь 2026
+
+**1.5.3**
+
+- Исправлено: команда с бесконечным или очень большим выводом могла занять гигабайты памяти, а ⌃C — не срабатывать. Теперь память не растёт, а ⌃C останавливает её сразу.
+- Безопасность: при входе через промежуточный сервер (ProxyJump) ему больше не отправляется сохранённый пароль конечного сервера. Пароль промежуточного сервера введёте в терминале.
+- Безопасность: правка из приложения сохраняет права доступа к файлу конфига; неиспользованный доступ к паролю сгорает через 2 минуты.
+- Подтверждение команд: спрашиваем и при вставке нескольких строк, если терминал выполнил бы их сразу.
+- Исправлено: последняя правка заметки терялась, если сразу перейти на другую вкладку (⌘1…⌘9) или закрыть её (⌘W).
+- Исправлено: если файл конфига — ссылка (например, на dotfiles), первая правка заменяла её обычным файлом.
+- Исправлено: переподключение не срабатывало, если перед обрывом в выводе было «Permission denied»; «Переподключить» несколько раз подряд оставляло лишние подключения.
+- Медленный диск, iCloud или Связка ключей больше не подвешивают окно.
+- Новые клавиши: ⌃Tab и ⌃⇧Tab — следующая и предыдущая вкладка. Прежние ⇧⌘] и ⇧⌘[ работают.
 
 **1.5.2**
 

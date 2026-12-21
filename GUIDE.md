@@ -50,7 +50,7 @@ The config is a plain text file — you can also edit it by hand (✎ button at 
 - **Cheat sheets:** buttons at the top. Click a command to paste it into the terminal, ⇧-click to run it.
   ＋ at the end of the bar creates a new cheat sheet; select text in the terminal before adding a command to prefill it.
 - **Variables in cheat sheets:** write `{{service}}` in a command, and Nodetty asks for the value before running it; `{{service:nginx}}` comes with a default. Values are remembered per server.
-- **Command confirmation:** right-click a folder → «Подтверждать команды» (confirm commands), or tick it in the server form. Commands from cheat sheets and notes then run only after you confirm. Pasting without Enter never asks.
+- **Command confirmation:** right-click a folder → «Подтверждать команды» (confirm commands), or tick it in the server form. Commands from cheat sheets and notes then run only after you confirm. Pasting a single line without Enter never asks; pasting several lines asks if the terminal would run them right away.
 - **Split panes:** ⌘D / ⇧⌘D, up to 4 per tab, or drag a server from the tree onto an edge of the terminal.
 - **Availability:** the dot next to a server is green when it answers on its SSH port, red when it doesn't, and hollow for servers behind ProxyJump (not checked). Turn it off in ⚙ → «Терминал» (terminal).
 - **Tabs:** drag them to reorder; right-click a tab for «Переподключить» (reconnect), «Дублировать» (duplicate), «Показать в дереве» (reveal in tree), «Закрыть другие» / «Закрыть справа» (close others / to the right).
@@ -127,7 +127,7 @@ Then delete `ShellDeck.app` and, when every Mac is updated, the `ShellDeck` fold
 | Move between panes | ⌥⌘ + arrows |
 | Type into all panes of the tab | ⌥⌘I |
 | Close pane / close window | ⌘W / ⇧⌘W |
-| Next / previous tab | ⇧⌘] / ⇧⌘[ , or ⌘1…⌘9 |
+| Next / previous tab | ⌃Tab / ⌃⇧Tab, ⇧⌘] / ⇧⌘[ , or ⌘1…⌘9 |
 | Notes | ⌘I |
 | Search terminal output / next / previous | ⌘F / ⌘G / ⇧⌘G |
 | Copy selection in terminal | ⌘C |
@@ -205,7 +205,7 @@ Nodetty копирует адрес, пользователя, порт, клю�
 - **Шпаргалки:** кнопки сверху. Клик по команде вставляет её в терминал, ⇧-клик — выполняет.
   ＋ в конце панели создаёт новую шпаргалку; если перед добавлением команды выделить текст в терминале, он подставится сам.
 - **Переменные в шпаргалках:** напишите в команде `{{сервис}}` — перед запуском Nodetty спросит значение; `{{сервис:nginx}}` — со значением по умолчанию. Введённое запоминается для каждого сервера.
-- **Подтверждение команд:** правый клик по папке → «Подтверждать команды» или отметка в форме сервера. Тогда команды из шпаргалок и заметок выполняются только после подтверждения. Вставка без Enter не спрашивает никогда.
+- **Подтверждение команд:** правый клик по папке → «Подтверждать команды» или отметка в форме сервера. Тогда команды из шпаргалок и заметок выполняются только после подтверждения. Вставка одной строки без Enter не спрашивает никогда; несколько строк — спрашивает, если терминал выполнил бы их сразу.
 - **Разделение экрана:** ⌘D / ⇧⌘D, до 4 панелей во вкладке, или перетащите сервер из дерева на край терминала.
 - **Доступность:** точка у сервера зелёная, если он отвечает на порту SSH, красная — если нет, пустая — у серверов за ProxyJump (их не проверить напрямую). Выключить — ⚙ → «Терминал».
 - **Вкладки:** перетаскивайте мышью, чтобы поменять порядок; правый клик по вкладке — «Переподключить», «Дублировать», «Показать в дереве», «Закрыть другие» / «Закрыть справа».
@@ -282,7 +282,7 @@ Nodetty использует системный `ssh`, поэтому всё и�
 | Переход между панелями | ⌥⌘ + стрелки |
 | Ввод во все панели вкладки | ⌥⌘I |
 | Закрыть панель / окно | ⌘W / ⇧⌘W |
-| Следующая / предыдущая вкладка | ⇧⌘] / ⇧⌘[ , или ⌘1…⌘9 |
+| Следующая / предыдущая вкладка | ⌃Tab / ⌃⇧Tab, ⇧⌘] / ⇧⌘[ , или ⌘1…⌘9 |
 | Заметки | ⌘I |
 | Поиск по выводу терминала / далее / ранее | ⌘F / ⌘G / ⇧⌘G |
 | Копировать выделение в терминале | ⌘C |
